@@ -1,0 +1,7 @@
+obj/
+bin/
+.idea/
+*.sln.iml
+*.csproj.iml
+*.user
+.DS_Store
